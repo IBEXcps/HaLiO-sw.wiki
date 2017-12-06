@@ -1,5 +1,3 @@
-# Converting images to insert on OLED screens
-
 The first step is to create a image that you would like to put on the OLED screen.
 
 Remeber that the screen is 128x64 pixels, an so should be your image.
